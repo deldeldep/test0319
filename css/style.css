@@ -1,0 +1,243 @@
+*{margin: 0;padding: 0;box-sizing: border-box;}
+a{text-decoration: none; color: #333;}
+body{background: #fff; color: #333;}
+ul{list-style: none;}
+.inner{
+    width: 1200px;
+    height: inherit;
+    margin: 0 auto;
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    border-bottom: 1px solid #ddd;
+    
+}
+header .inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav>ul{
+    display: flex;
+}
+nav>ul>li{
+    width: 150px;
+    text-align: center;
+    border: 1px solid #ddd;
+    margin-left: -1px;
+    transition: .3s;
+}
+nav>ul>li:hover{
+    background: #1e2d83;
+}
+nav>ul>li:hover>a{
+    color: #fff;
+    font-weight: bold;
+}
+nav>ul>li>a{
+    display: block;
+    padding: 10px;
+    transition: .3s;
+}
+nav>ul>li>ul{
+    display: none;
+    position: absolute;
+    width: 150px;
+    height: 200px;
+    background: #4b5fd1;
+    top: 73px;
+    z-index: 10;
+}
+nav>ul>li>ul li{
+    transition: .3s;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+}
+nav>ul>li>ul li:hover{
+    background: #fff;
+}
+nav>ul>li>ul li:hover>a{
+    color: #1e2d83;
+    font-weight: bold;
+}
+nav>ul>li>ul li a{
+    color: #fff;
+    transition: .3s;
+}
+main{
+    width: 1200px;
+    height: 500px;
+    margin: 0 auto;
+}
+.slider{
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+.slider ul{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+.slider ul li{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 100%;
+}
+.slider ul li:first-child{
+    left: 0;
+}
+.contents{
+    display: flex;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+.contents>div{
+    height: 200px;
+    padding: 10px;
+}
+.contents>div>h2{
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+.noticeGallery{
+    flex-basis: 500px;
+}
+.tabs{}
+.tabs ul{
+    display: flex;
+}
+.tabs ul li{
+    width: 100px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+.tabs ul li a{
+    display: block;
+    padding: 5px;
+}
+.tabs ul li.active{
+    border: none;
+    background: #1e2d83;
+}
+.tabs ul li.active>a{
+    color: #fff;
+}
+.tabContent{}
+.tabContent>div{
+    background: #fff;
+}
+.notice{
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+.notice ul li{
+    line-height: 200%;
+    border-bottom: 1px solid #ddd;
+}
+.notice ul li:last-child{
+    border: none;
+}
+.notice ul li a{
+    display: flex;
+    justify-content: space-between;
+}
+.notice ul li a strong{}
+.notice ul li a span{}
+.gallery{
+    display: none;
+}
+.gallery ul{
+    display: flex;
+    justify-content: space-between;
+}
+.gallery ul li{}
+
+.banner{
+    flex-basis: 400px;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+.banner img{
+    width: 100%;
+    height: 150px;
+}
+.shortcut{
+    flex-basis: 300px;
+}
+.shortcut img{
+    margin-top: 10px;
+    width: 100%;
+}
+footer{
+    width: 100%;
+    height: 100px;
+    border-top: 1px solid #ddd;
+    background: #1e2d83;
+}
+footer .inner{
+    display: flex;
+}
+.f_logo{
+    flex-basis: 200px;
+    border-right: 1px solid #ddd;
+    border-left: 1px solid #ddd;
+    padding: 30px 0;
+}
+
+.f_info{
+    flex-grow: 1;
+    border-right: 1px solid #ddd;
+}
+.f_menu{
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+}
+.f_menu ul{
+    display: flex;
+    gap: 20px;
+}
+.f_menu ul li{}
+.f_menu ul li a{}
+.copyright{
+    padding: 10px;
+    color: rgba(255,255,255,.5);
+}
+.popup{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0,0,0,.5);
+    display: none;
+}
+.modal{
+    width: 500px;
+    height: 500px;
+    background: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    padding: 50px;
+}
+.modal h2{
+    margin-bottom: 10px;
+}
+.modal p{
+    line-height: 200%;
+}
+.modal .close{
+    border: none;
+    background: #1e2d83;
+    color: #fff;
+    padding: 5px 10px;
+    position: relative;
+    top: 50px;
+    left: 300px;
+}
